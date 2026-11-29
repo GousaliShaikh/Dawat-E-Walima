@@ -386,7 +386,7 @@ function show(i){scs.forEach(function(s,j){s.classList.toggle('on',j===i)});cvr.
 function enter(){if(done)return;done=true;tms.forEach(clearTimeout);var r=en.getBoundingClientRect();cvr.classList.add('opening');startMusic();burst(r.left+r.width/2,r.top+r.height/2);
 setTimeout(function(){b.classList.remove('lock');b.classList.add('go');scrollTo(0,0)},rm?0:350);setTimeout(function(){cvr.classList.add('gone')},rm?50:1600)}
 en.onclick=enter;
-if(rm){show(scs.length-1);en.disabled=false}else{var tt=0;[1300,2600,560,560,560,1000,0].forEach(function(d,i){tms.push(setTimeout(function(){show(i)},tt));tt+=d});tms.push(setTimeout(function(){en.disabled=false;en.focus({preventScroll:true})},tt+3000))}
+if(rm){show(scs.length-1);en.disabled=false}else{var tt=0;[1300,2600,560,560,560,1000,0].forEach(function(d,i){tms.push(setTimeout(function(){show(i)},tt));tt+=d});tms.push(setTimeout(function(){en.disabled=false;en.focus({preventScroll:true})},tt+1000))}
 /* reveal date: gold foil unveil, odometer digits, flipping letters */
 var rv=D.getElementById('rv'),stage=D.getElementById('stage');
 (function(){var wk=stage.querySelector('.dwk'),dd=stage.querySelector('.dday'),mo=stage.querySelector('.dmon');
